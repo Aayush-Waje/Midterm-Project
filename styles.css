@@ -1,0 +1,32 @@
+
+.pageArea {
+    display: flex;
+    gap: 30px;
+}
+.bookSection {
+    width: 35%;
+    background-color: Tan;
+    padding: 15px;
+}
+.formSection {
+    width: 60%;
+    background-color: Beige;
+    padding: 15px;
+}
+label {
+    display: inline-block;
+    width: 110px;
+}
+input {
+    width: 220px;
+}
+button {
+    padding: 5px 10px;
+}
+#bookDetails {
+    font-weight: bold;
+}
+hr {
+    margin-top: 25px;
+    margin-bottom: 25px;
+}

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Midterm Project</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="scripts.js" defer></script>
+</head>
+<body>
+    <h1>The Book Collection</h1>
+    <div class="pageArea">
+        <div class="bookSection">
+            <h2>Current Books</h2>
+
+            <ul id="bookList"></ul>
+        </div>
+        <div class="formSection">
+            <h2>Create A Book</h2>
+
+            <p>
+                <label for="newTitle">Title:</label>
+                <input type="text" id="newTitle">
+            </p>
+
+            <p>
+                <label for="newAuthor">Author:</label>
+                <input type="text" id="newAuthor">
+            </p>
+
+            <p>
+                <label for="newSeries">Series:</label>
+                <input type="text" id="newSeries">
+            </p>
+
+            <p>
+                <label for="newYear">Year:</label>
+                <input type="text" id="newYear">
+            </p>
+
+            <button onclick="createBook()">Add Book</button>
+
+            <hr>
+
+            <h2>Read Book Details</h2>
+
+            <p>
+                <label for="readTitle">Book Title:</label>
+                <input type="text" id="readTitle">
+            </p>
+
+            <button onclick="readBook()">Find Book</button>
+
+            <p id="bookDetails"></p>
+
+            <hr>
+
+            <h2>Update A Book</h2>
+
+            <p>
+                <label for="updateSearchTitle">Current Title:</label>
+                <input type="text" id="updateSearchTitle">
+            </p>
+
+            <p>
+                <label for="updateTitle">New Title:</label>
+                <input type="text" id="updateTitle">
+            </p>
+
+            <p>
+                <label for="updateAuthor">New Author:</label>
+                <input type="text" id="updateAuthor">
+            </p>
+
+            <p>
+                <label for="updateSeries">New Series:</label>
+                <input type="text" id="updateSeries">
+            </p>
+
+            <p>
+                <label for="updateYear">New Year:</label>
+                <input type="text" id="updateYear">
+            </p>
+
+            <button onclick="updateBook()">Update Book</button>
+
+            <hr>
+
+            <h2>Delete A Book</h2>
+
+            <p>
+                <label for="deleteTitle">Book Title:</label>
+                <input type="text" id="deleteTitle">
+            </p>
+
+            <button onclick="deleteBook()">Delete Book</button>
+        </div>
+    </div>
+</body>
+</html>
+
